@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-05 08:33:45"
+    "updated_at": "2026-12-05 17:33:34"
   },
   "dashboard": {
     "crypto_fear_index": 9,
@@ -11,15 +11,15 @@
   },
   "signals": [
     {
-      "id": "WIF_1796459625",
+      "id": "WIF_1796492014",
       "symbol": "WIF",
       "asset_type": "Crypto",
-      "price": "0.12",
+      "price": "0.11",
       "signal_type": "Golden Cross",
       "action": "Buy",
       "value_display": "Oversold Reversal",
       "score": 88,
-      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (34.4) is in neutral zone.",
+      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (32.3) is in neutral zone.",
       "sparkline": [
         0.1366419941186905,
         0.1403290033340454,
@@ -27,17 +27,17 @@
         0.13682200014591217,
         0.1352979987859726,
         0.11525700241327286,
-        0.11722999811172485
+        0.11467999964952469
       ],
       "stats": {
-        "rsi": "34.4",
+        "rsi": "32.3",
         "vol_ratio": "1.5x",
         "high_24h": "0.12",
-        "low_24h": "0.11"
+        "low_24h": "0.10"
       }
     },
     {
-      "id": "COIN_1796459625",
+      "id": "COIN_1796492014",
       "symbol": "COIN",
       "asset_type": "Stock",
       "price": "91.32",
@@ -63,7 +63,7 @@
       }
     },
     {
-      "id": "MSTR_1796459625",
+      "id": "MSTR_1796492014",
       "symbol": "MSTR",
       "asset_type": "Stock",
       "price": "64.40",
@@ -89,145 +89,15 @@
       }
     },
     {
-      "id": "XRP_1796459625",
-      "symbol": "XRP",
+      "id": "BNB_1796492014",
+      "symbol": "BNB",
       "asset_type": "Crypto",
-      "price": "0.75",
+      "price": "429.48",
       "signal_type": "Whale Buy",
       "action": "Buy",
       "value_display": "Volume Spike",
       "score": 85,
-      "ai_analysis": "MACD momentum is weakening, potential pullback ahead.  RSI dropped to 21.1, entering [Oversold] zone. Rebound likely.  Abnormal volume detected (2.8x avg), showing institutional buying.  Price broke below Bollinger Lower Band. Mean reversion expected.",
-      "sparkline": [
-        0.9389899969100952,
-        0.942110002040863,
-        0.9464520215988159,
-        0.9261080026626587,
-        0.8507170081138611,
-        0.7342020273208618,
-        0.7501999735832214
-      ],
-      "stats": {
-        "rsi": "21.1",
-        "vol_ratio": "2.8x",
-        "high_24h": "0.75",
-        "low_24h": "0.71"
-      }
-    },
-    {
-      "id": "SOL_1796459625",
-      "symbol": "SOL",
-      "asset_type": "Crypto",
-      "price": "57.44",
-      "signal_type": "Panic Sell",
-      "action": "Sell",
-      "value_display": "Volume Dump",
-      "score": 82,
-      "ai_analysis": "MACD momentum is weakening, potential pullback ahead.  RSI dropped to 20.8, entering [Oversold] zone. Rebound likely.  Abnormal volume detected (2.9x avg), showing panic selling.  Price broke below Bollinger Lower Band. Mean reversion expected.",
-      "sparkline": [
-        71.34329223632812,
-        72.4693832397461,
-        72.41195678710938,
-        70.442626953125,
-        68.79463958740234,
-        57.58253479003906,
-        57.439998626708984
-      ],
-      "stats": {
-        "rsi": "20.8",
-        "vol_ratio": "2.9x",
-        "high_24h": "57.88",
-        "low_24h": "54.95"
-      }
-    },
-    {
-      "id": "DOGE_1796459625",
-      "symbol": "DOGE",
-      "asset_type": "Crypto",
-      "price": "0.05",
-      "signal_type": "Panic Sell",
-      "action": "Sell",
-      "value_display": "Volume Dump",
-      "score": 82,
-      "ai_analysis": "MACD momentum is weakening, potential pullback ahead.  RSI dropped to 22.8, entering [Oversold] zone. Rebound likely.  Abnormal volume detected (2.7x avg), showing panic selling.  Price broke below Bollinger Lower Band. Mean reversion expected.",
-      "sparkline": [
-        0.0574209988117218,
-        0.05926699936389923,
-        0.058706000447273254,
-        0.057693999260663986,
-        0.05645199865102768,
-        0.04685100167989731,
-        0.04611000046133995
-      ],
-      "stats": {
-        "rsi": "22.8",
-        "vol_ratio": "2.7x",
-        "high_24h": "0.05",
-        "low_24h": "0.04"
-      }
-    },
-    {
-      "id": "BTC_1796459625",
-      "symbol": "BTC",
-      "asset_type": "Crypto",
-      "price": "44940.32",
-      "signal_type": "Watching",
-      "action": "Watch",
-      "value_display": "Choppy",
-      "score": 50,
-      "ai_analysis": "MACD momentum is weakening, potential pullback ahead.  RSI dropped to 12.5, entering [Oversold] zone. Rebound likely.  Abnormal volume detected (2.2x avg), showing panic selling.  Price broke below Bollinger Lower Band. Mean reversion expected.",
-      "sparkline": [
-        59959.484375,
-        59535.66015625,
-        59621.58203125,
-        58867.9921875,
-        52760.890625,
-        45358.2890625,
-        44940.3203125
-      ],
-      "stats": {
-        "rsi": "12.5",
-        "vol_ratio": "2.2x",
-        "high_24h": "45419.41",
-        "low_24h": "43277.99"
-      }
-    },
-    {
-      "id": "ETH_1796459625",
-      "symbol": "ETH",
-      "asset_type": "Crypto",
-      "price": "1406.07",
-      "signal_type": "Watching",
-      "action": "Watch",
-      "value_display": "Choppy",
-      "score": 50,
-      "ai_analysis": "MACD momentum is weakening, potential pullback ahead.  RSI dropped to 17.8, entering [Oversold] zone. Rebound likely.  Abnormal volume detected (2.3x avg), showing panic selling.  Price broke below Bollinger Lower Band. Mean reversion expected.",
-      "sparkline": [
-        1654.6524658203125,
-        1663.0745849609375,
-        1661.653076171875,
-        1645.016357421875,
-        1610.9549560546875,
-        1412.350341796875,
-        1406.0699462890625
-      ],
-      "stats": {
-        "rsi": "17.8",
-        "vol_ratio": "2.3x",
-        "high_24h": "1422.07",
-        "low_24h": "1360.82"
-      }
-    },
-    {
-      "id": "BNB_1796459625",
-      "symbol": "BNB",
-      "asset_type": "Crypto",
-      "price": "444.68",
-      "signal_type": "Watching",
-      "action": "Watch",
-      "value_display": "Choppy",
-      "score": 50,
-      "ai_analysis": "MACD momentum is weakening, potential pullback ahead.  RSI dropped to 21.4, entering [Oversold] zone. Rebound likely.  Abnormal volume detected (2.2x avg), showing institutional buying.  Price broke below Bollinger Lower Band. Mean reversion expected.",
+      "ai_analysis": "MACD momentum is weakening, potential pullback ahead.  RSI dropped to 15.9, entering [Oversold] zone. Rebound likely.  Abnormal volume detected (2.5x avg), showing institutional buying.  Price broke below Bollinger Lower Band. Mean reversion expected.",
       "sparkline": [
         554.5411987304688,
         554.0025634765625,
@@ -235,17 +105,147 @@
         558.274658203125,
         519.5386962890625,
         428.86383056640625,
-        444.67999267578125
+        429.4800109863281
       ],
       "stats": {
-        "rsi": "21.4",
-        "vol_ratio": "2.2x",
-        "high_24h": "444.44",
-        "low_24h": "420.88"
+        "rsi": "15.9",
+        "vol_ratio": "2.5x",
+        "high_24h": "446.00",
+        "low_24h": "408.09"
       }
     },
     {
-      "id": "SHIB_1796459625",
+      "id": "XRP_1796492014",
+      "symbol": "XRP",
+      "asset_type": "Crypto",
+      "price": "0.74",
+      "signal_type": "Whale Buy",
+      "action": "Buy",
+      "value_display": "Volume Spike",
+      "score": 85,
+      "ai_analysis": "MACD momentum is weakening, potential pullback ahead.  RSI dropped to 19.5, entering [Oversold] zone. Rebound likely.  Abnormal volume detected (3.1x avg), showing institutional buying.  Price broke below Bollinger Lower Band. Mean reversion expected.",
+      "sparkline": [
+        0.9389899969100952,
+        0.942110002040863,
+        0.9464520215988159,
+        0.9261080026626587,
+        0.8507170081138611,
+        0.7342020273208618,
+        0.7427999973297119
+      ],
+      "stats": {
+        "rsi": "19.5",
+        "vol_ratio": "3.1x",
+        "high_24h": "0.76",
+        "low_24h": "0.71"
+      }
+    },
+    {
+      "id": "BTC_1796492014",
+      "symbol": "BTC",
+      "asset_type": "Crypto",
+      "price": "44227.90",
+      "signal_type": "Panic Sell",
+      "action": "Sell",
+      "value_display": "Volume Dump",
+      "score": 82,
+      "ai_analysis": "MACD momentum is weakening, potential pullback ahead.  RSI dropped to 12.1, entering [Oversold] zone. Rebound likely.  Abnormal volume detected (2.6x avg), showing panic selling.  Price broke below Bollinger Lower Band. Mean reversion expected.",
+      "sparkline": [
+        59959.484375,
+        59535.66015625,
+        59621.58203125,
+        58867.9921875,
+        52760.890625,
+        45358.2890625,
+        44227.8984375
+      ],
+      "stats": {
+        "rsi": "12.1",
+        "vol_ratio": "2.6x",
+        "high_24h": "45419.41",
+        "low_24h": "41185.41"
+      }
+    },
+    {
+      "id": "ETH_1796492014",
+      "symbol": "ETH",
+      "asset_type": "Crypto",
+      "price": "1350.58",
+      "signal_type": "Panic Sell",
+      "action": "Sell",
+      "value_display": "Volume Dump",
+      "score": 82,
+      "ai_analysis": "MACD momentum is weakening, potential pullback ahead.  RSI dropped to 16.2, entering [Oversold] zone. Rebound likely.  Abnormal volume detected (3.0x avg), showing panic selling.  Price broke below Bollinger Lower Band. Mean reversion expected.",
+      "sparkline": [
+        1654.6524658203125,
+        1663.0745849609375,
+        1661.653076171875,
+        1645.016357421875,
+        1610.9549560546875,
+        1412.350341796875,
+        1350.5799560546875
+      ],
+      "stats": {
+        "rsi": "16.2",
+        "vol_ratio": "3.0x",
+        "high_24h": "1422.07",
+        "low_24h": "1262.90"
+      }
+    },
+    {
+      "id": "SOL_1796492014",
+      "symbol": "SOL",
+      "asset_type": "Crypto",
+      "price": "56.63",
+      "signal_type": "Panic Sell",
+      "action": "Sell",
+      "value_display": "Volume Dump",
+      "score": 82,
+      "ai_analysis": "MACD momentum is weakening, potential pullback ahead.  RSI dropped to 20.3, entering [Oversold] zone. Rebound likely.  Abnormal volume detected (3.2x avg), showing panic selling.  Price broke below Bollinger Lower Band. Mean reversion expected.",
+      "sparkline": [
+        71.34329223632812,
+        72.4693832397461,
+        72.41195678710938,
+        70.442626953125,
+        68.79463958740234,
+        57.58253479003906,
+        56.630001068115234
+      ],
+      "stats": {
+        "rsi": "20.3",
+        "vol_ratio": "3.2x",
+        "high_24h": "57.88",
+        "low_24h": "53.43"
+      }
+    },
+    {
+      "id": "DOGE_1796492014",
+      "symbol": "DOGE",
+      "asset_type": "Crypto",
+      "price": "0.04",
+      "signal_type": "Panic Sell",
+      "action": "Sell",
+      "value_display": "Volume Dump",
+      "score": 82,
+      "ai_analysis": "MACD momentum is weakening, potential pullback ahead.  RSI dropped to 21.5, entering [Oversold] zone. Rebound likely.  Abnormal volume detected (3.2x avg), showing panic selling.  Price broke below Bollinger Lower Band. Mean reversion expected.",
+      "sparkline": [
+        0.0574209988117218,
+        0.05926699936389923,
+        0.058706000447273254,
+        0.057693999260663986,
+        0.05645199865102768,
+        0.04685100167989731,
+        0.04456000030040741
+      ],
+      "stats": {
+        "rsi": "21.5",
+        "vol_ratio": "3.2x",
+        "high_24h": "0.05",
+        "low_24h": "0.04"
+      }
+    },
+    {
+      "id": "SHIB_1796492014",
       "symbol": "SHIB",
       "asset_type": "Crypto",
       "price": "0.00",
@@ -253,7 +253,7 @@
       "action": "Watch",
       "value_display": "Choppy",
       "score": 50,
-      "ai_analysis": "MACD momentum is weakening, potential pullback ahead.  RSI dropped to 3.2, entering [Oversold] zone. Rebound likely.  Price broke below Bollinger Lower Band. Mean reversion expected.",
+      "ai_analysis": "MACD momentum is weakening, potential pullback ahead.  RSI dropped to 2.2, entering [Oversold] zone. Rebound likely.  Abnormal volume detected (2.3x avg), showing panic selling.  Price broke below Bollinger Lower Band. Mean reversion expected.",
       "sparkline": [
         3.999999989900971e-06,
         3.999999989900971e-06,
@@ -261,17 +261,17 @@
         3.999999989900971e-06,
         3.999999989900971e-06,
         3.000000106112566e-06,
-        3.010000000358559e-06
+        2.9600000743812416e-06
       ],
       "stats": {
-        "rsi": "3.2",
-        "vol_ratio": "1.9x",
+        "rsi": "2.2",
+        "vol_ratio": "2.3x",
         "high_24h": "0.00",
         "low_24h": "0.00"
       }
     },
     {
-      "id": "SPY_1796459625",
+      "id": "SPY_1796492014",
       "symbol": "SPY",
       "asset_type": "Stock",
       "price": "728.08",
@@ -297,7 +297,7 @@
       }
     },
     {
-      "id": "QQQ_1796459625",
+      "id": "QQQ_1796492014",
       "symbol": "QQQ",
       "asset_type": "Stock",
       "price": "654.41",
@@ -323,7 +323,7 @@
       }
     },
     {
-      "id": "NVDA_1796459625",
+      "id": "NVDA_1796492014",
       "symbol": "NVDA",
       "asset_type": "Stock",
       "price": "138.81",
@@ -349,7 +349,7 @@
       }
     },
     {
-      "id": "TSLA_1796459625",
+      "id": "TSLA_1796492014",
       "symbol": "TSLA",
       "asset_type": "Stock",
       "price": "410.65",
@@ -375,7 +375,7 @@
       }
     },
     {
-      "id": "AAPL_1796459625",
+      "id": "AAPL_1796492014",
       "symbol": "AAPL",
       "asset_type": "Stock",
       "price": "345.87",
@@ -401,7 +401,7 @@
       }
     },
     {
-      "id": "MSFT_1796459625",
+      "id": "MSFT_1796492014",
       "symbol": "MSFT",
       "asset_type": "Stock",
       "price": "450.00",
