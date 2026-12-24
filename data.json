@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-23 23:35:27"
+    "updated_at": "2026-12-24 03:52:33"
   },
   "dashboard": {
-    "crypto_fear_index": 10,
+    "crypto_fear_index": 13,
     "crypto_fear_label": "Extreme Fear",
     "stock_market_mood": 97,
     "market_summary_headline": "Opportunity: SHIB",
@@ -11,7 +11,7 @@
   },
   "signals": [
     {
-      "id": "SHIB_1798068927",
+      "id": "SHIB_1798084353",
       "symbol": "SHIB",
       "asset_type": "Crypto",
       "price": "0.00",
@@ -19,7 +19,7 @@
       "action": "Hold",
       "value_display": "Strong Trend",
       "score": 70,
-      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (39.0) is in neutral zone.  Price broke above Bollinger Upper Band. Strong momentum.",
+      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (42.1) is in neutral zone.  Price broke above Bollinger Upper Band. Strong momentum.",
       "sparkline": [
         3.000000106112566e-06,
         3.000000106112566e-06,
@@ -27,147 +27,173 @@
         3.000000106112566e-06,
         3.000000106112566e-06,
         3.000000106112566e-06,
-        3.1800000215298496e-06
+        3.189999915775843e-06
       ],
       "stats": {
-        "rsi": "39.0",
+        "rsi": "42.1",
         "vol_ratio": "0.8x",
         "high_24h": "0.00",
         "low_24h": "0.00"
       }
     },
     {
-      "id": "BTC_1798068927",
+      "id": "BTC_1798084353",
       "symbol": "BTC",
       "asset_type": "Crypto",
-      "price": "47079.99",
-      "signal_type": "Watching",
-      "action": "Watch",
-      "value_display": "Choppy",
-      "score": 50,
-      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (41.4) is in neutral zone.",
-      "sparkline": [
-        44772.53515625,
-        45702.828125,
-        47046.83984375,
-        46406.328125,
-        44984.3203125,
-        47983.51953125,
-        47079.98828125
-      ],
-      "stats": {
-        "rsi": "41.4",
-        "vol_ratio": "0.7x",
-        "high_24h": "47973.51",
-        "low_24h": "46163.81"
-      }
-    },
-    {
-      "id": "ETH_1798068927",
-      "symbol": "ETH",
-      "asset_type": "Crypto",
-      "price": "1524.40",
-      "signal_type": "Watching",
-      "action": "Watch",
-      "value_display": "Choppy",
-      "score": 50,
-      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (47.9) is in neutral zone.",
-      "sparkline": [
-        1435.2388916015625,
-        1514.7930908203125,
-        1563.358154296875,
-        1540.157470703125,
-        1485.6739501953125,
-        1545.01025390625,
-        1524.4000244140625
-      ],
-      "stats": {
-        "rsi": "47.9",
-        "vol_ratio": "0.7x",
-        "high_24h": "1544.79",
-        "low_24h": "1485.09"
-      }
-    },
-    {
-      "id": "SOL_1798068927",
-      "symbol": "SOL",
-      "asset_type": "Crypto",
-      "price": "59.18",
-      "signal_type": "Watching",
-      "action": "Watch",
-      "value_display": "Choppy",
-      "score": 50,
-      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (43.4) is in neutral zone.",
-      "sparkline": [
-        55.987693786621094,
-        57.69362258911133,
-        60.28197479248047,
-        59.44287872314453,
-        58.00668716430664,
-        60.40728759765625,
-        59.18000030517578
-      ],
-      "stats": {
-        "rsi": "43.4",
-        "vol_ratio": "0.9x",
-        "high_24h": "60.41",
-        "low_24h": "58.11"
-      }
-    },
-    {
-      "id": "BNB_1798068927",
-      "symbol": "BNB",
-      "asset_type": "Crypto",
-      "price": "454.02",
-      "signal_type": "Watching",
-      "action": "Watch",
-      "value_display": "Choppy",
-      "score": 50,
-      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (41.4) is in neutral zone.",
-      "sparkline": [
-        434.79669189453125,
-        442.8760986328125,
-        453.9971008300781,
-        450.8396911621094,
-        441.2015380859375,
-        461.2494812011719,
-        454.0199890136719
-      ],
-      "stats": {
-        "rsi": "41.4",
-        "vol_ratio": "0.7x",
-        "high_24h": "461.24",
-        "low_24h": "445.84"
-      }
-    },
-    {
-      "id": "XRP_1798068927",
-      "symbol": "XRP",
-      "asset_type": "Crypto",
-      "price": "0.77",
+      "price": "47019.44",
       "signal_type": "Watching",
       "action": "Watch",
       "value_display": "Choppy",
       "score": 50,
       "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (41.2) is in neutral zone.",
       "sparkline": [
-        0.7610499858856201,
+        45702.828125,
+        47046.83984375,
+        46406.328125,
+        44984.3203125,
+        47983.51953125,
+        47983.51953125,
+        47019.44140625
+      ],
+      "stats": {
+        "rsi": "41.2",
+        "vol_ratio": "0.7x",
+        "high_24h": "47196.93",
+        "low_24h": "46905.84"
+      }
+    },
+    {
+      "id": "ETH_1798084353",
+      "symbol": "ETH",
+      "asset_type": "Crypto",
+      "price": "1525.69",
+      "signal_type": "Watching",
+      "action": "Watch",
+      "value_display": "Choppy",
+      "score": 50,
+      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (47.8) is in neutral zone.",
+      "sparkline": [
+        1514.7930908203125,
+        1563.358154296875,
+        1540.157470703125,
+        1485.6739501953125,
+        1545.01025390625,
+        1545.01025390625,
+        1525.68994140625
+      ],
+      "stats": {
+        "rsi": "47.8",
+        "vol_ratio": "0.7x",
+        "high_24h": "1534.19",
+        "low_24h": "1520.57"
+      }
+    },
+    {
+      "id": "SOL_1798084353",
+      "symbol": "SOL",
+      "asset_type": "Crypto",
+      "price": "58.98",
+      "signal_type": "Watching",
+      "action": "Watch",
+      "value_display": "Choppy",
+      "score": 50,
+      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (43.0) is in neutral zone.",
+      "sparkline": [
+        57.69362258911133,
+        60.28197479248047,
+        59.44287872314453,
+        58.00668716430664,
+        60.40728759765625,
+        60.40728759765625,
+        58.97999954223633
+      ],
+      "stats": {
+        "rsi": "43.0",
+        "vol_ratio": "0.9x",
+        "high_24h": "59.21",
+        "low_24h": "58.81"
+      }
+    },
+    {
+      "id": "BNB_1798084353",
+      "symbol": "BNB",
+      "asset_type": "Crypto",
+      "price": "452.65",
+      "signal_type": "Watching",
+      "action": "Watch",
+      "value_display": "Choppy",
+      "score": 50,
+      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (40.8) is in neutral zone.",
+      "sparkline": [
+        442.8760986328125,
+        453.9971008300781,
+        450.8396911621094,
+        441.2015380859375,
+        461.2494812011719,
+        461.2494812011719,
+        452.6499938964844
+      ],
+      "stats": {
+        "rsi": "40.8",
+        "vol_ratio": "0.7x",
+        "high_24h": "454.20",
+        "low_24h": "451.90"
+      }
+    },
+    {
+      "id": "DOGE_1798084353",
+      "symbol": "DOGE",
+      "asset_type": "Crypto",
+      "price": "0.05",
+      "signal_type": "Watching",
+      "action": "Watch",
+      "value_display": "Choppy",
+      "score": 50,
+      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (47.5) is in neutral zone.",
+      "sparkline": [
+        0.04794200137257576,
+        0.050158001482486725,
+        0.0487929992377758,
+        0.04773300141096115,
+        0.051134999841451645,
+        0.051134999841451645,
+        0.04983000084757805
+      ],
+      "stats": {
+        "rsi": "47.5",
+        "vol_ratio": "0.8x",
+        "high_24h": "0.05",
+        "low_24h": "0.05"
+      }
+    },
+    {
+      "id": "XRP_1798084353",
+      "symbol": "XRP",
+      "asset_type": "Crypto",
+      "price": "0.78",
+      "signal_type": "Watching",
+      "action": "Watch",
+      "value_display": "Choppy",
+      "score": 50,
+      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (41.5) is in neutral zone.",
+      "sparkline": [
         0.769993007183075,
         0.7935900092124939,
         0.7775740027427673,
         0.7537810206413269,
         0.7794179916381836,
-        0.7749000191688538
+        0.7794179916381836,
+        0.7768999934196472
       ],
       "stats": {
-        "rsi": "41.2",
-        "vol_ratio": "0.7x",
+        "rsi": "41.5",
+        "vol_ratio": "0.8x",
         "high_24h": "0.78",
-        "low_24h": "0.75"
+        "low_24h": "0.77"
       }
     },
     {
-      "id": "WIF_1798068927",
+      "id": "WIF_1798084353",
       "symbol": "WIF",
       "asset_type": "Crypto",
       "price": "0.11",
@@ -177,13 +203,13 @@
       "score": 50,
       "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (44.9) is in neutral zone.",
       "sparkline": [
-        0.11139500141143799,
         0.11504799872636795,
         0.11914300173521042,
         0.11435899883508682,
         0.10692799836397171,
         0.1104239970445633,
-        0.11321999877691269
+        0.1104239970445633,
+        0.11275999993085861
       ],
       "stats": {
         "rsi": "44.9",
@@ -193,7 +219,7 @@
       }
     },
     {
-      "id": "SPY_1798068927",
+      "id": "SPY_1798084353",
       "symbol": "SPY",
       "asset_type": "Stock",
       "price": "734.44",
@@ -201,25 +227,25 @@
       "action": "Watch",
       "value_display": "Choppy",
       "score": 50,
-      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (59.9) is in neutral zone.  Volume is extremely low, market is waiting for direction.",
+      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (59.4) is in neutral zone.  Volume is extremely low, market is waiting for direction.",
       "sparkline": [
-        716.8030395507812,
         727.3900146484375,
         727.3900146484375,
         727.3900146484375,
         731.47998046875,
-        731.47998046875,
+        728.7000122070312,
+        734.4400024414062,
         734.4400024414062
       ],
       "stats": {
-        "rsi": "59.9",
-        "vol_ratio": "0.5x",
-        "high_24h": "734.81",
-        "low_24h": "726.95"
+        "rsi": "59.4",
+        "vol_ratio": "0.6x",
+        "high_24h": "734.82",
+        "low_24h": "726.94"
       }
     },
     {
-      "id": "QQQ_1798068927",
+      "id": "QQQ_1798084353",
       "symbol": "QQQ",
       "asset_type": "Stock",
       "price": "677.26",
@@ -227,25 +253,25 @@
       "action": "Watch",
       "value_display": "Choppy",
       "score": 50,
-      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (60.8) is in neutral zone.  Volume is extremely low, market is waiting for direction.",
+      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (59.6) is in neutral zone.",
       "sparkline": [
-        666.2273559570312,
         676.7190551757812,
         676.7190551757812,
         676.7190551757812,
         677.989990234375,
-        677.989990234375,
+        669.1900024414062,
+        677.260009765625,
         677.260009765625
       ],
       "stats": {
-        "rsi": "60.8",
+        "rsi": "59.6",
         "vol_ratio": "0.6x",
         "high_24h": "677.74",
-        "low_24h": "666.40"
+        "low_24h": "666.39"
       }
     },
     {
-      "id": "NVDA_1798068927",
+      "id": "NVDA_1798084353",
       "symbol": "NVDA",
       "asset_type": "Stock",
       "price": "140.81",
@@ -253,25 +279,25 @@
       "action": "Watch",
       "value_display": "Choppy",
       "score": 50,
-      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (50.4) is in neutral zone.",
+      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (50.8) is in neutral zone.",
       "sparkline": [
-        137.77000427246094,
         141.22000122070312,
         141.22000122070312,
         141.22000122070312,
         141.44000244140625,
-        141.44000244140625,
+        134.92999267578125,
+        140.80999755859375,
         140.80999755859375
       ],
       "stats": {
-        "rsi": "50.4",
+        "rsi": "50.8",
         "vol_ratio": "0.7x",
-        "high_24h": "141.15",
+        "high_24h": "141.33",
         "low_24h": "133.61"
       }
     },
     {
-      "id": "TSLA_1798068927",
+      "id": "TSLA_1798084353",
       "symbol": "TSLA",
       "asset_type": "Stock",
       "price": "394.02",
@@ -281,23 +307,23 @@
       "score": 50,
       "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (58.1) is in neutral zone.  Volume is extremely low, market is waiting for direction.",
       "sparkline": [
-        376.0299987792969,
         393.3299865722656,
         393.3299865722656,
         393.3299865722656,
         391.5400085449219,
-        391.5400085449219,
+        392.1600036621094,
+        394.0199890136719,
         394.0199890136719
       ],
       "stats": {
         "rsi": "58.1",
         "vol_ratio": "0.6x",
-        "high_24h": "394.97",
-        "low_24h": "385.18"
+        "high_24h": "394.99",
+        "low_24h": "385.16"
       }
     },
     {
-      "id": "AAPL_1798068927",
+      "id": "AAPL_1798084353",
       "symbol": "AAPL",
       "asset_type": "Stock",
       "price": "342.43",
@@ -307,12 +333,12 @@
       "score": 50,
       "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (51.2) is in neutral zone.  Volume is extremely low, market is waiting for direction.",
       "sparkline": [
-        328.7300109863281,
         337.760009765625,
         337.760009765625,
         337.760009765625,
         342.010009765625,
-        342.010009765625,
+        341.5400085449219,
+        342.42999267578125,
         342.42999267578125
       ],
       "stats": {
@@ -323,7 +349,7 @@
       }
     },
     {
-      "id": "MSFT_1798068927",
+      "id": "MSFT_1798084353",
       "symbol": "MSFT",
       "asset_type": "Stock",
       "price": "460.21",
@@ -333,12 +359,12 @@
       "score": 50,
       "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (50.8) is in neutral zone.  Volume is extremely low, market is waiting for direction.",
       "sparkline": [
-        439.20001220703125,
         452.1499938964844,
         452.1499938964844,
         452.1499938964844,
         458.760009765625,
-        458.760009765625,
+        458.9100036621094,
+        460.2099914550781,
         460.2099914550781
       ],
       "stats": {
@@ -349,33 +375,33 @@
       }
     },
     {
-      "id": "COIN_1798068927",
+      "id": "COIN_1798084353",
       "symbol": "COIN",
       "asset_type": "Stock",
-      "price": "98.23",
+      "price": "97.08",
       "signal_type": "Watching",
       "action": "Watch",
       "value_display": "Choppy",
       "score": 50,
-      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (47.2) is in neutral zone.  Volume is extremely low, market is waiting for direction.",
+      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (45.4) is in neutral zone.  Volume is extremely low, market is waiting for direction.",
       "sparkline": [
-        92.87000274658203,
         93.66999816894531,
         93.66999816894531,
         93.66999816894531,
         96.83000183105469,
-        96.83000183105469,
-        98.2300033569336
+        97.08000183105469,
+        97.08000183105469,
+        97.08000183105469
       ],
       "stats": {
-        "rsi": "47.2",
-        "vol_ratio": "0.5x",
-        "high_24h": "98.43",
-        "low_24h": "95.19"
+        "rsi": "45.4",
+        "vol_ratio": "0.6x",
+        "high_24h": "97.31",
+        "low_24h": "92.70"
       }
     },
     {
-      "id": "MSTR_1798068927",
+      "id": "MSTR_1798084353",
       "symbol": "MSTR",
       "asset_type": "Stock",
       "price": "61.41",
@@ -383,19 +409,19 @@
       "action": "Watch",
       "value_display": "Choppy",
       "score": 50,
-      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (38.9) is in neutral zone.",
+      "ai_analysis": "MACD is above signal line, indicating a bullish trend.  RSI (38.5) is in neutral zone.",
       "sparkline": [
-        58.79999923706055,
         59.150001525878906,
         59.150001525878906,
         59.150001525878906,
         57.97999954223633,
-        57.97999954223633,
+        61.5099983215332,
+        61.40999984741211,
         61.40999984741211
       ],
       "stats": {
-        "rsi": "38.9",
-        "vol_ratio": "0.7x",
+        "rsi": "38.5",
+        "vol_ratio": "0.8x",
         "high_24h": "61.71",
         "low_24h": "58.44"
       }
